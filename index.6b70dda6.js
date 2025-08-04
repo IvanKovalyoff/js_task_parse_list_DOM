@@ -1,0 +1,2 @@
+document.addEventListener("DOMContentLoaded",function(){var t,a=function(t){return parseFloat(t.replace(/[$,]/g,""))},e=document.querySelector("ul");(t=Array.from(e.querySelectorAll("li"))).sort(function(t,e){var r=a(t.dataset.salary);return a(e.dataset.salary)-r}),t.forEach(function(t){e.appendChild(t)}),Array.from(e.querySelectorAll("li")).map(function(t){return{name:t.textContent.trim(),position:t.dataset.position,salary:a(t.dataset.salary),age:parseInt(t.dataset.age,10)}})});
+//# sourceMappingURL=index.6b70dda6.js.map
